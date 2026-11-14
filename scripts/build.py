@@ -223,6 +223,10 @@ def main():
             GA.append([g["g"], g["p"], g["y"] or (m[2] if len(m) > 2 else None),
                        list(dict.fromkeys(tr(k) for k in g["k"])), g["o"],
                        extra.get("dates", {}).get(g["g"]), m[0], m[1]])
+        # Games not in the thread's list (e.g. third-party ports by Nintendo-owned studios): data/extra.json -> games_add
+        for g in extra.get("games_add", []):
+            m = MC.get(g["g"] + "|" + g["p"]) or MC.get(g["g"]) or [None, None]
+            GA.append([g["g"], g["p"], g["y"], g["k"], g.get("o", []), g.get("d"), m[0], m[1]])
 
     # Credit corrections checked against end credits (data/extra.json -> credit_fixes)
     GROUPS = {"PG#3", "PG#4", "PG#5", "PG#6", "PG#7", "PG#9", "PG#10", "SDPG", "CoPG (former EPD#1+2)"}
