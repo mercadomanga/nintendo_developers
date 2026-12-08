@@ -306,6 +306,10 @@
    "ms": 89,
    "src": [
     [
+     "Game Freak careers brochure (249 staff, March 2025)",
+     "https://www.gamefreak.co.jp/wordpress/wp-content/uploads/2025/12/251212_gf_career.pdf"
+    ],
+    [
      "Metacritic",
      "https://www.metacritic.com/game/pokemon-pokopia/"
     ]
@@ -425,7 +429,7 @@
    "who": "Daisuke Uchiyama (president)",
    "known": "Tekken, Ace Combat and the Tales of series; co-developer of Super Smash Bros. for Wii U / 3DS and Ultimate",
    "web": "https://www.bandainamcostudios.com/",
-   "ms": 96,
+   "ms": 95,
    "note": "Bandai Namco's development arm, split off from Namco Bandai Games in 2012. Its Malaysian studio (opened 2016) also shows up in Nintendo credits; the Singapore studio now belongs to Nintendo as Nintendo Studios Singapore. The 2025 figure (1,177) comes from Japan's pension database.",
    "src": [
     [
@@ -699,7 +703,7 @@
    "former": true
   },
   "PG#3": {
-   "ms": 96,
+   "ms": 95,
    "src": [
     "Metacritic",
     "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/"
@@ -815,7 +819,7 @@
  },
  "scores": {
   "_about": "Metascores for games in the credits list (exact thread titles, after the parser's title fixes). Only verified scores.",
-  "The Legend of Zelda: Ocarina of Time (remake)": 96,
+  "The Legend of Zelda: Ocarina of Time (remake)": 95,
   "Pokémon Pokopia": 89,
   "Fire Emblem: Fortune's Weave": 89,
   "Donkey Kong Bananza": 91,
@@ -1582,7 +1586,7 @@
    "https://www.metacritic.com/game/metroid-prime-4-beyond/"
   ],
   "The Legend of Zelda: Ocarina of Time (remake)": [
-   96,
+   95,
    "https://www.metacritic.com/game/the-legend-of-zelda-ocarina-of-time-2026/"
   ],
   "Pokémon Pokopia": [
@@ -1678,7 +1682,7 @@
    "https://www.metacritic.com/game/pokemon-brilliant-diamond/"
   ],
   "Pikmin 4: Nintendo Switch 2 Edition + Dandori Academy": [
-   84,
+   83,
    "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/"
   ],
   "WWE 2K25|Switch 2": [
