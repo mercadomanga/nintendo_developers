@@ -267,8 +267,12 @@
    "who": "Satoru Iwata †, Masahiro Sakurai (alumni), Shinya Kumazaki",
    "known": "Kirby, EarthBound, Super Smash Bros. (N64)",
    "web": "https://www.hallab.co.jp/",
-   "upcoming": "Spring 2027 on Switch 2",
+   "upcoming": "4 March 2027 on Switch 2",
    "src": [
+    [
+     "Gematsu",
+     "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027"
+    ],
     [
      "Automaton",
      "https://automaton-media.com/en/news/kirby-and-the-world-beyond-brand-new-3d-action-game-in-the-kirby-series-comes-to-nintendo-switch-2-in-spring-2027/"
@@ -837,7 +841,8 @@
   "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition": "2026-06-10",
   "Hyrule Warriors: Age of Calamity – Definitive Edition": "2027-02-25",
   "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV": "2025-07-24",
-  "Nintendo Switch 2 Welcome Tour": "2025-06-05"
+  "Nintendo Switch 2 Welcome Tour": "2025-06-05",
+  "Kirby and the World Beyond": "2027-03-04"
  },
  "scores": {
   "_about": "Metascores for games in the credits list (exact thread titles, after the parser's title fixes). Only verified scores.",
