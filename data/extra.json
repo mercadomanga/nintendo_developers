@@ -693,6 +693,28 @@
     ]
    ],
    "web": "https://www.tantalus.com.au/"
+  },
+  "PUX Corporation": {
+   "disp": "PUX Corporation",
+   "r": "jp",
+   "loc": "Osaka, Japan",
+   "y": 2012,
+   "own": "Nintendo 49.22% (70% from 1 Apr 2027) · Panasonic 30%",
+   "ot": "Nintendo 49%",
+   "known": "Face, image and handwriting recognition; in-house development tools for Nintendo",
+   "who": "Hidetaka Fukae (CEO)",
+   "web": "https://www.pux.co.jp/",
+   "note": "Spun off from Panasonic in 2012; Nintendo has held a stake since 2013. Its FaceU face-recognition engine is licensed in Pokémon X/Y, and PUX lists Brain Age's handwriting and voice recognition (made before the spin-off) among its work. Nintendo is buying Morpho's 20.78% to make it a subsidiary on 1 April 2027.",
+   "src": [
+    [
+     "Nintendo press release",
+     "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+    ],
+    [
+     "Pokémon X manual",
+     "https://www.nintendo.co.jp/3ds/ekjj/detail/man_ekja_01.pdf"
+    ]
+   ]
   }
  },
  "groups": {
