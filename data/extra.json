@@ -804,12 +804,12 @@
    "known": "Smart-device games"
   },
   "CoPG (former EPD#1+2)": {
-   "ms": 89,
+   "ms": 88,
    "disp": "Nintendo EPD CoPG",
    "known": "Games made with outside studios (Fire Emblem, Pokémon spin-offs, Mario sports)",
    "src": [
     "Metacritic",
-    "https://www.metacritic.com/game/fire-emblem-fortunes-weave/"
+    "https://www.metacritic.com/game/xenoblade-chronicles-3/critic-reviews/?platform=nintendo-switch-2"
    ]
   }
  },
@@ -1714,6 +1714,10 @@
   "WWE 2K26|Switch 2": [
    82,
    "https://www.metacritic.com/game/wwe-2k26/critic-reviews/?platform=nintendo-switch-2"
+  ],
+  "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition": [
+   88,
+   "https://www.metacritic.com/game/xenoblade-chronicles-3/critic-reviews/?platform=nintendo-switch-2"
   ]
  },
  "games_add": [
