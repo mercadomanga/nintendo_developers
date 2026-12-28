@@ -643,11 +643,15 @@
    "known": "Bayonetta, Astral Chain, NieR: Automata",
    "web": "https://www.platinumgames.com/",
    "ms": 80,
-   "note": "Headcount is shrinking: 356 in 2024, 250 in 2026.",
+   "note": "Headcount is shrinking: 356 in 2024, 250 in January 2026. Social insurance records show 235 insured staff in December 2026, down from 259 a year earlier (unofficial).",
    "src": [
     [
      "Metacritic",
      "https://www.metacritic.com/game/bayonetta-origins-cereza-and-the-lost-demon/"
+    ],
+    [
+     "Compalyze (social insurance records)",
+     "https://compalyze.co.jp/company/2120001116459"
     ]
    ]
   },
