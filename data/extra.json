@@ -98,7 +98,7 @@
    "y": 2023,
    "own": "Nintendo 80% · DeNA 20%",
    "ot": "Nintendo 80%",
-   "known": "Online services and apps",
+   "known": "Network services, servers and app features for Nintendo platforms and games",
    "note": "Joint venture with DeNA, announced in November 2022 and opened in April 2023 to build Nintendo's network services.",
    "src": [
     [
@@ -106,9 +106,7 @@
      "https://www.rpgsite.net/news/14001-nintendo-opens-nintendo-systems-division-in-partnership-with-dena"
     ]
    ],
-   "web": "https://www.nintendo-systems.com/",
-   "hide": 1,
-   "_hide": "Hidden until it is credited on a game; remove \"hide\" to show the card again."
+   "web": "https://www.nintendo-systems.com/"
   },
   "1-Up Studio": {
    "disp": "1-Up Studio",
@@ -1006,21 +1004,64 @@
   },
   "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition": {
    "other": [
-    "Logical Beat"
+    "Logical Beat",
+    "Star Factory"
    ],
-   "src": "https://logicalbeat.co.jp/work/"
+   "src": "https://logicalbeat.co.jp/work/ · https://www.starfactory-inc.co.jp/"
   },
   "Xenoblade Chronicles 2 - Nintendo Switch 2 Edition": {
    "other": [
-    "Logical Beat"
+    "Logical Beat",
+    "Star Factory"
    ],
-   "src": "https://logicalbeat.co.jp/work/"
+   "src": "https://logicalbeat.co.jp/work/ · https://www.starfactory-inc.co.jp/"
   },
   "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition": {
    "other": [
-    "Logical Beat"
+    "Logical Beat",
+    "Star Factory"
    ],
-   "src": "https://logicalbeat.co.jp/work/"
+   "src": "https://logicalbeat.co.jp/work/ · https://www.starfactory-inc.co.jp/"
+  },
+  "Xenoblade Chronicles X: Definitive Edition": {
+   "other": [
+    "Star Factory"
+   ],
+   "src": "https://www.starfactory-inc.co.jp/"
+  },
+  "Super Mario Party": {
+   "other": [
+    "CA Production",
+    "WILL"
+   ],
+   "src": "https://www.mariowiki.com/CAProduction · https://www.mariowiki.com/WILL_Co.,_Ltd."
+  },
+  "Mario Party Superstars": {
+   "other": [
+    "CA Production",
+    "WILL"
+   ],
+   "src": "https://www.mariowiki.com/CAProduction · https://www.mariowiki.com/WILL_Co.,_Ltd."
+  },
+  "Super Mario Party Jamboree": {
+   "other": [
+    "CA Production",
+    "WILL"
+   ],
+   "src": "https://www.mariowiki.com/CAProduction · https://www.mariowiki.com/WILL_Co.,_Ltd."
+  },
+  "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV": {
+   "other": [
+    "CA Production",
+    "WILL"
+   ],
+   "src": "https://www.mariowiki.com/CAProduction · https://www.mariowiki.com/WILL_Co.,_Ltd."
+  },
+  "Nintendo Switch 2 Welcome Tour": {
+   "other": [
+    "CA Production"
+   ],
+   "src": "https://www.mariowiki.com/CAProduction · https://www.mariowiki.com/WILL_Co.,_Ltd."
   }
  },
  "mc": {
